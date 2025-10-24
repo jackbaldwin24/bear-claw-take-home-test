@@ -1,0 +1,33 @@
+{
+  "id": "JOB-2025-01",
+  "title": "Senior Front End Engineer",
+  "milestone": "Interview",
+  "statusAccepting": true,
+  "priority": "Hot",
+  "workMode": "Remote",
+  "highlight": "green",
+  "owner": "Jane Recruiter",
+  "assignee": "John Sourcer",
+  "companyId": "acme",
+  "contactId": "bob-loblaw",
+  "industry": "Software",
+  "minExperience": 3,
+  "certifications": ["AWS Associate"],
+  "skills": ["React", "TypeScript", "Node.js"],
+  "hardSkills": ["React", "TypeScript"],
+  "salary": 90000,
+  "benefits": ["401k", "Health", "PTO"],
+  "kickoffDate": "2025-02-01",
+  "open": 1,
+  "published": 0,
+  "dateCreated": "2025-01-15",
+  "dateModified": "2025-01-16",
+  "externalLinks": ["https://example.com/careers/123"],
+  "locations": [
+    {"street":"123 Main St","city":"Austin","state":"TX","zip":"78701","primary":true}
+  ],
+  "descriptions": {
+    "internal": "<h1>Full Stack Developer – Internal Notes</h1>\n<p><strong>Hiring Manager:</strong> Jane Recruiter<br><strong>Recruiter:</strong> John Sourcer</p>\n\n<h2>Position Overview</h2>\n<p>We’re sourcing for a strong mid-to-senior level <strong>Full Stack Developer</strong> with solid JavaScript experience on both front-end and back-end. Ideal candidate has professional exposure to <strong>React</strong> and <strong>Node.js</strong>, comfortable with TypeScript, and can work independently in a remote setup. The role reports to the Engineering Manager in Austin.</p>\n\n<h2>Recruiter Notes</h2>\n<ul>\n  <li>Client prefers candidates with prior SaaS or B2B platform experience.</li>\n  <li>Must have production experience with cloud-hosted apps (AWS or GCP).</li>\n  <li>Budget approved for up to <strong>$95K base</strong> + 10% bonus.</li>\n  <li>Remote-first, but prefer candidates in Central or Eastern time zones.</li>\n  <li>2 rounds of interviews + short take-home test (frontend API integration).</li>\n</ul>\n\n<h2>Ideal Candidate Profile</h2>\n<ul>\n  <li>3–5 years professional full-stack experience.</li>\n  <li>Strong with <em>React, Node.js, PostgreSQL, REST APIs</em>.</li>\n  <li>Bonus: GraphQL, Docker, or familiarity with serverless architectures.</li>\n  <li>Comfortable in Agile teams, participating in daily standups.</li>\n</ul>\n\n<h2>Screening Questions</h2>\n<ol>\n  <li>Walk me through a recent project that used both React and Node.</li>\n  <li>How do you handle API error states in a production front-end?</li>\n  <li>What’s your approach to performance optimization?</li>\n</ol>",
+    "published": "<h1>Senior Front-End Engineer</h1>\n<p><strong>About the Role:</strong> We’re looking for a detail-oriented Front-End Engineer to join our growing platform team. You’ll collaborate with designers and backend engineers to deliver scalable, performant web experiences using <strong>React</strong>, <strong>TypeScript</strong>, and <strong>Material UI</strong>. You’ll also help mentor junior engineers and shape our front-end architecture as we modernize our tech stack.</p>\n\n<h2>Key Responsibilities</h2>\n<ul>\n  <li>Build and maintain reusable, accessible UI components and design systems.</li>\n  <li>Collaborate with product managers and designers to plan and implement new features.</li>\n  <li>Work closely with backend teams to integrate REST and GraphQL APIs efficiently.</li>\n  <li>Lead performance optimization and browser compatibility efforts.</li>\n  <li>Participate in code reviews, architecture discussions, and pair programming sessions.</li>\n  <li>Contribute to continuous improvement of developer experience and tooling.</li>\n</ul>\n\n<h2>Requirements</h2>\n<ol>\n  <li>4+ years of professional experience with <strong>React</strong> or similar front-end frameworks.</li>\n  <li>Strong command of <strong>TypeScript</strong>, component composition, and state management patterns.</li>\n  <li>Experience with <strong>GraphQL</strong> and modern API integration best practices.</li>\n  <li>Comfortable with CI/CD, Git workflows, and code review processes.</li>\n  <li>Understanding of accessibility (WCAG) and responsive design principles.</li>\n  <li>Excellent communication and collaboration skills.</li>\n</ol>\n\n<h3>Preferred Qualifications</h3>\n<ul>\n  <li>Experience with <em>Next.js</em> and server-side rendering.</li>\n  <li>Familiarity with <em>Vite</em>, <em>Playwright</em>, or <em>Cypress</em> for testing and tooling.</li>\n  <li>Exposure to back-end development using Node.js or Python.</li>\n  <li>Contributions to open source projects or a strong personal portfolio.</li>\n</ul>\n\n<h2>Our Tech Stack</h2>\n<ul>\n  <li>Front-End: React 19, TypeScript, Material UI, Vite, Zustand</li>\n  <li>Back-End: Node.js, Express, PostgreSQL, GraphQL, Redis</li>\n  <li>Cloud & Tools: AWS, Docker, GitHub Actions, Figma, Linear</li>\n</ul>\n\n<h2>Company Culture</h2>\n<p>At <strong>Acme Corp</strong>, we value transparency, learning, and collaboration. Our engineers pair program, write tests, and regularly share knowledge through weekly tech talks. We encourage a healthy work-life balance and offer flexible hours and remote-first policies. You’ll join a team that genuinely cares about building sustainable, inclusive technology that impacts millions of users.</p>\n\n<h2>Interview Process</h2>\n<ol>\n  <li><strong>Intro Chat</strong> – 30-minute conversation with a recruiter to discuss your background and interests.</li>\n  <li><strong>Technical Assessment</strong> – a short take-home project or live coding session focused on React and TypeScript fundamentals.</li>\n  <li><strong>Team Interview</strong> – meet your potential teammates and discuss how you collaborate and approach real-world problems.</li>\n  <li><strong>Final Chat</strong> – a cultural fit interview with leadership.</li>\n</ol>\n\n<p><em>We encourage candidates from all backgrounds to apply. Even if you don’t meet every bullet point, we’d still love to hear from you.</em></p>\n\n<p><a href=\"https://example.com/apply\">Apply here →</a></p>"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "JOB-2025-02",
+  "title": "Senior Front End Engineer (Multi‑Site)",
+  "milestone": "Submission",
+  "statusAccepting": true,
+  "priority": "Warm",
+  "workMode": "Hybrid",
+  "highlight": "green",
+  "owner": "Jane Recruiter",
+  "assignee": "John Sourcer",
+  "companyId": "globex",
+  "contactId": "hannah-lee",
+  "industry": "Software",
+  "minExperience": 4,
+  "certifications": ["AWS Associate"],
+  "skills": ["React", "TypeScript", "Node.js", "GraphQL"],
+  "hardSkills": ["React", "TypeScript"],
+  "salary": 120000,
+  "benefits": ["401k", "Health", "PTO", "Stock Options"],
+  "kickoffDate": "2025-02-10",
+  "open": 1,
+  "published": 1,
+  "dateCreated": "2025-02-01",
+  "dateModified": "2025-02-08",
+  "externalLinks": [
+    "https://example.com/careers/456",
+    "https://example.com/company"
+  ],
+  "locations": [
+    {"street": "500 Market St", "city": "San Francisco", "state": "CA", "zip": "94105", "primary": true},
+    {"street": "", "city": "New York", "state": "NY", "zip": "10001", "primary": false},
+    {"street": "12 Old Street", "city": "London", "state": "", "zip": "EC1V 9DX", "primary": false}
+  ],
+  "descriptions": {
+    "internal": "<h1>Senior Front‑End Engineer – Internal Notes</h1>\n<p><strong>Hiring Manager:</strong> Jane Recruiter<br><strong>Recruiter:</strong> John Sourcer</p>\n\n<h2>Position Overview</h2>\n<p>Hybrid role with core collaboration in SF; candidates in NYC or London hubs acceptable. Strong <strong>React</strong> + <strong>TypeScript</strong>, modern tooling, and design‑system experience required. Works closely with platform team to evolve shared components.</p>\n\n<h2>Recruiter Notes</h2>\n<ul>\n  <li>Multi‑site team: SF (primary), NYC, London.</li>\n  <li>Cloud exposure preferred (AWS); GraphQL is a plus.</li>\n  <li>Budget up to <strong>$125K base</strong> + equity range.</li>\n  <li>2–3 rounds total; practical UI exercise (accessibility + state mgmt).</li>\n</ul>\n\n<h2>Ideal Candidate Profile</h2>\n<ul>\n  <li>4–6 years front‑end experience.</li>\n  <li>Deep in <em>React, TypeScript, testing</em>; some Node helpful.</li>\n  <li>Understands accessibility and performance budgets.</li>\n</ul>",
+    "published": "<h1>Senior Front‑End Engineer</h1>\n<p><strong>About the Role:</strong> Join our platform team to build polished, accessible web experiences with <strong>React</strong> and <strong>TypeScript</strong>. This is a <strong>Hybrid</strong> role with hubs in <strong>San Francisco</strong>, <strong>New York</strong>, and <strong>London</strong>.</p>\n\n<h2>What You’ll Do</h2>\n<ul>\n  <li>Ship reusable UI components and design‑system patterns.</li>\n  <li>Partner with Design/Backend to deliver features at quality.</li>\n  <li>Integrate REST/GraphQL APIs and optimize performance.</li>\n</ul>\n\n<h2>Requirements</h2>\n<ul>\n  <li>4+ years with React + TypeScript.</li>\n  <li>Strong component design, state mgmt, and testing.</li>\n  <li>Bonus: GraphQL, Node.js, or a11y expertise.</li>\n</ul>\n\n<p><strong>Comp:</strong> $120,000 base + equity, benefits (401k, Health, PTO).</p>\n<p><a href=\"https://example.com/apply/456\">Apply here →</a></p>"
+  }
+}

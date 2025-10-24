@@ -1,0 +1,20 @@
+/* --------- Global layout padding --------- */
+
+body {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+@media (min-width: 900px) {
+  body {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+
+@media (min-width: 1200px) {
+  body {
+    padding-left: 48px;
+    padding-right: 48px;
+  }
+}

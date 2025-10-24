@@ -1,0 +1,20 @@
+[
+  {
+    "id": "acme",
+    "name": "Acme Corp",
+    "contacts": [
+      { "id": "bob-loblaw", "name": "Bob Loblaw", "email": "bob@acme.com", "title": "HR Manager" },
+      { "id": "alice-nguyen", "name": "Alice Nguyen", "email": "alice@acme.com", "title": "Talent Lead" },
+      { "id": "carlos-santos", "name": "Carlos Santos", "email": "carlos@acme.com", "title": "Recruiter" }
+    ]
+  },
+  {
+    "id": "globex",
+    "name": "Globex Corporation",
+    "contacts": [
+      { "id": "hannah-lee", "name": "Hannah Lee", "email": "hannah.lee@globex.com", "title": "Hiring Manager" },
+      { "id": "miguel-torres", "name": "Miguel Torres", "email": "miguel.torres@globex.com", "title": "HR Business Partner" },
+      { "id": "priya-patel", "name": "Priya Patel", "email": "priya.patel@globex.com", "title": "Talent Acquisition Lead" }
+    ]
+  }
+]
