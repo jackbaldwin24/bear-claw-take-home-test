@@ -1,4 +1,8 @@
+
 # 🧩 Job Record – UI Take‑Home (React + TypeScript + Vite)
+
+![App Preview](./screenshot.png)
+
 
 A focused front‑end implementation of a recruiting **Job Record** screen. The goal was to demonstrate clean component structure and thoughtful UX  while keeping the footprint small enough to review quickly.
 
